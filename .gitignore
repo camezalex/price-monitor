@@ -1,0 +1,16 @@
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Python-кэш
+__pycache__/
+*.pyc
+
+# Данные, которые генерируются скриптами
+data/
+
+# Streamlit / IDE
+.streamlit/
+.vscode/
+.idea/
